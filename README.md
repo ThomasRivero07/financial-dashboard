@@ -1,5 +1,9 @@
 # Financial Dashboard
 
+## Demo en vivo
+ [Ver dashboard online](https://financial-dashboard-840t.onrender.com/)
+
+
 ## Descripción
 Dashboard interactivo de análisis financiero en tiempo real. Visualiza precios históricos, medias móviles, volumen de transacciones y métricas clave de las principales acciones del mercado (Apple, Tesla, Google, Microsoft, Amazon, NVIDIA).
 
